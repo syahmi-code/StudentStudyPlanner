@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Default Android Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Student Study Planner Theme -->
+    <color name="primary_blue">#2457A6</color>
+    <color name="primary_dark">#172B4D</color>
+    <color name="accent_blue">#3B82F6</color>
+
+    <!-- Background Colors -->
+    <color name="app_background">#F4F7FC</color>
+    <color name="card_background">#E5EDFA</color>
+    <color name="input_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#172B4D</color>
+    <color name="text_secondary">#68778D</color>
+
+    <!-- Border Color -->
+    <color name="border_color">#D2DDEC</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#DC2626</color>
+    <color name="priority_medium">#D97706</color>
+    <color name="priority_low">#16A34A</color>
+
+</resources>
