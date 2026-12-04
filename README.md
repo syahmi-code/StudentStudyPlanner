@@ -50,7 +50,7 @@ Students often struggle to manage their academic tasks and deadlines effectively
 ## Application Screenshots
 
 ### Home Screen
-![Home Screen](./screenshots/home.png)
+![Home Screen](./ss_ict602/home.png)
 
 ### Study Plan Result
 ![Study Plan Result](./screenshots/result.png)
