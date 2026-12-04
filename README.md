@@ -49,7 +49,14 @@ Students often struggle to manage their academic tasks and deadlines effectively
 
 ## Application Screenshots
 
-Application screenshots will be added in this section.
+| Home Screen | Study Plan Result |
+| :---: | :---: |
+| <img src="screenshots/home.png" width="250"> | <img src="screenshots/result.png" width="250"> |
+
+| Study History | About Application |
+| :---: | :---: |
+| <img src="screenshots/history.png" width="250"> | <img src="screenshots/about.png" width="250"> |
+
 
 ## How to Use the Application
 
