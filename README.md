@@ -49,14 +49,17 @@ Students often struggle to manage their academic tasks and deadlines effectively
 
 ## Application Screenshots
 
-| Home Screen | Study Plan Result |
-| :---: | :---: |
-| <img src="screenshots/home.png" width="250"> | <img src="screenshots/result.png" width="250"> |
+### Home Screen
+![Home Screen](./screenshots/home.png)
 
-| Study History | About Application |
-| :---: | :---: |
-| <img src="screenshots/history.png" width="250"> | <img src="screenshots/about.png" width="250"> |
+### Study Plan Result
+![Study Plan Result](./screenshots/result.png)
 
+### Study History
+![Study History](./screenshots/history.png)
+
+### About Application
+![About Application](./screenshots/about.png)
 
 ## How to Use the Application
 
