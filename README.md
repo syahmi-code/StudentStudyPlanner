@@ -53,13 +53,13 @@ Students often struggle to manage their academic tasks and deadlines effectively
 ![Home Screen](./screenshots/home%20screen.png)
 
 ### Study Plan Result
-![Study Plan Result](./screenshots/result.png)
+![Study Plan Result](./screenshots/study%20plan%20result.png)
 
 ### Study History
-![Study History](./screenshots/history.png)
+![Study History](./screenshots/study%20history.png)
 
 ### About Application
-![About Application](./screenshots/about.png)
+![About Application](./screenshots/about%20application.png)
 
 ## How to Use the Application
 
